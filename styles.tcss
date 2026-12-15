@@ -1,0 +1,23 @@
+Screen {
+    layout: horizontal;
+}
+
+#sidebar {
+    width: 30%;
+    min-width: 22;
+    max-width: 40;
+    height: 100%;
+    border-right: solid $primary;
+    background: $surface;
+}
+
+#viewer {
+    width: 1fr;
+    height: 100%;
+    padding: 1 2;
+}
+
+ListItem {
+    padding: 0 1;
+}
+
