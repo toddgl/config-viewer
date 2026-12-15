@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python
 # .config/share/config-viewer/main.py
 
 #!/usr/bin/env python3
@@ -63,6 +63,11 @@ class ConfigReadmeApp(App[Path | None]):
 
 
 if __name__ == "__main__":
+    import sys
+
     selected_path = ConfigReadmeApp().run()
     if selected_path:
-        print(selected_path)
+        if len(sys.argv) > 1:
+            Path(sys.argv[1]).write_text(str(selected_path), encoding="utf-8")
+        else:
+            print(selected_path)
