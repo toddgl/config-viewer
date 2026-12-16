@@ -3,12 +3,26 @@ Screen {
 }
 
 #sidebar {
-    width: 30%;
-    min-width: 22;
-    max-width: 40;
+    width: 34%;
+    min-width: 26;
+    max-width: 44;
     height: 100%;
     border-right: solid $primary;
     background: $surface;
+}
+
+#filter-input {
+    dock: top;
+    margin: 0 1 1 1;
+    border: tall $primary-darken-2;
+}
+
+#filter-input:focus {
+    border: tall $accent;
+}
+
+#repo-list {
+    height: 1fr;
 }
 
 #viewer {
@@ -19,5 +33,5 @@ Screen {
 
 ListItem {
     padding: 0 1;
+    margin-bottom: 1;
 }
-
